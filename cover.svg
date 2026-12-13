@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="296" viewBox="0 0 1000 296" role="img" aria-labelledby="title">
+<title id="title">DROUS | Game Design</title>
+<defs><linearGradient id="bg"><stop stop-color="#101718"/><stop offset="1" stop-color="#202c29"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b6c8ad" stroke-opacity=".09"/></pattern></defs>
+<rect width="1000" height="296" rx="14" fill="url(#bg)"/><rect x="12" y="12" width="976" height="272" rx="7" fill="url(#grid)" stroke="#8ea98c" stroke-opacity=".43"/>
+<g fill="none" stroke="#a9bf99" stroke-width="2"><path d="M27 58V27h31M942 27h31v31M27 238v31h31M942 269h31v-31"/><path d="M605 247L707 186h124l121 61M605 47l102 61h124l121-61M707 108v78m124-78v78M625 233V59m308 0v174M655 215V79m248 0v136" opacity=".55"/><rect x="748" y="123" width="44" height="63" rx="3" opacity=".9"/><path d="M770 123V98m-13 0h26M758 139h24m-12 8v22" opacity=".6"/></g>
+<circle cx="770" cy="98" r="4" fill="#d5a77c"/>
+<g font-family="monospace"><text x="52" y="68" font-size="19" letter-spacing="3" fill="#b5c8a9">INDIE GAME DESIGN / 01</text><text x="48" y="160" font-size="92" font-weight="700" letter-spacing="7" fill="#f0f3e8">DROUS</text><path d="M52 184h422" stroke="#9ab38d" stroke-width="2"/><text x="52" y="223" font-size="19" letter-spacing="2" fill="#d7dfd1">MECHANICS  /  PROTOTYPES  /  PLAYTESTS</text></g></svg>
